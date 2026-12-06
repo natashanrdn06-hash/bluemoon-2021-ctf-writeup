@@ -1,7 +1,7 @@
 # BlueMoon:2021 — Lab 2 Report
 
-**Name:** [Your name]
-**Student ID:** [Your student ID]
+**Name:** Natasha binti Nordin  
+**Student ID:** 52215125517
 
 ## Executive summary
 
@@ -339,15 +339,3 @@ The id output showed uid=0(root). I read /root/root.txt, which returned the fina
 - **Unsafe privileged script:** Robin could run a script as Jerry, and the script executed untrusted feedback as a shell command. Never evaluate user input as a command; validate input and avoid shell evaluation.
 - **Docker group grants root-equivalent access:** A user able to control the Docker daemon can mount the host filesystem. Treat Docker access as privileged administrative access and restrict group membership.
 - **Information exposure:** The web path and QR code disclosed FTP access; FTP then exposed a user note and password list. Avoid publishing secrets in web assets or unauthenticated file shares; prefer encrypted file-transfer protocols and least privilege.
-
-## Evidence index
-
-Screenshots are embedded beside the procedures and findings they support above. The [evidence index](evidence/README.md) groups the source images by step.
-
-Before publishing publicly, review screenshots for passwords, flags, account names, and any unrelated personal information. These credentials and flags belong to the lab machine; do not reuse them elsewhere.
-
-
-
-
-
-
