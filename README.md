@@ -1,7 +1,7 @@
 # BlueMoon:2021 Lab Write-Up
 
-**Name:** [Your name]
-**Student ID:** [Your student ID]
+**Name:** Natasha binti Nordin
+**Student ID:** 52215125517
 
 ## Lab scope
 
@@ -208,8 +208,6 @@ The numbered screenshots are included in [`evidence/`](evidence/README.md) and g
 11. Jerry identity, `/home` discovery, and second flag
 12. Docker image listing
 13. Root identity and root flag
-
-Before publishing publicly, review screenshots for passwords, flags, account names, and any unrelated personal information. These credentials and flags belong to the lab machine; do not reuse them elsewhere.
 
 
 Screenshot index: [evidence/README.md](evidence/README.md).
